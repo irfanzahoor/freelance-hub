@@ -2,6 +2,8 @@
 
 Freelance platforms, skills aur leads — aik jagah. ERPNext hero skill hai, baaki skills SkillPath ki 20 services + nayi top 5 se aati hain.
 
+**Naya banda yahan se shuru kare:** `START-HERE.md` kholo — pehle 7 din ki checklist andar hai. Poora rasta `roadmap/` me hai: Noob se Master, 5 phases, har phase ke exit criteria ke sath.
+
 ## Start kahan se karein
 
 1. **Upwork — primary.** Long, hourly, implementation-grade ERPNext kaam. Start $22-25/hr, 3-5 five-star reviews ke baad $30-35/hr. Fee 0-15% per contract, aam tor pe ~10%. Pakistan payout: Direct to Local Bank $0.99, ~4 business days.
@@ -12,6 +14,8 @@ Toptal / Lemon.io / Gun.io pehle nahi — acceptance ~1-3%, ERPNext ki khaas dem
 
 ## Repo structure
 
+- `START-HERE.md` — naye bande ke liye shuruat: 3 rastay, pehle 7 din ki checklist
+- `roadmap/` — Noob se Master ka poora rasta: 5 phases, exit criteria, kaun sa platform kab
 - `platforms/` — 20 platforms, har aik ki file: fee, Pakistan payout, kya chahiye, leads kaise generate karein
 - `skills/` — SkillPath ki 20 services + nayi top 5: ERPNext, marketing, SaaS, AI, automation, video, data, design
 - `research/` — deep research reports, sources ke sath
