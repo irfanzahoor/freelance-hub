@@ -217,3 +217,98 @@
 .md-header__option .md-select:hover {
   border-color: var(--md-gold--light);
 }
+
+/* --- Hero (home landing page) ------------------------------------- */
+
+/* Navy gradient panel with a gold rule — the banner look, as a
+   content block. The md-button inside is Material's own button. */
+.md-typeset .hero {
+  background: linear-gradient(135deg, #0a2453 0%, #123a75 70%, #14457f 100%);
+  border-radius: 0.75rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 2px 10px rgba(6, 23, 51, 0.35);
+  border-bottom: 3px solid var(--md-gold);
+}
+
+.md-typeset .hero h1 {
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+
+/* No gold bar under the hero title — the panel already has one. */
+.md-typeset .hero h1::after {
+  display: none;
+}
+
+.md-typeset .hero p {
+  color: #dbe7f7;
+}
+
+.md-typeset .hero strong {
+  color: #fff;
+}
+
+.md-typeset .hero .md-button--primary {
+  background-color: var(--md-gold);
+  border-color: var(--md-gold);
+  color: #0a2453;
+  font-weight: 700;
+}
+
+.md-typeset .hero .md-button--primary:hover,
+.md-typeset .hero .md-button--primary:focus {
+  background-color: var(--md-gold--light);
+  border-color: var(--md-gold--light);
+  color: #0a2453;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .hero {
+  background: linear-gradient(135deg, #081c42 0%, #0d2b57 70%, #103463 100%);
+}
+
+/* --- Grid cards ---------------------------------------------------- */
+
+/* Gold top border + a small lift on hover, so entry cards read as
+   clickable, not as a plain list. */
+.md-typeset .grid.cards > ul > li {
+  border-top: 3px solid var(--md-gold);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(10, 36, 83, 0.2);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+/* Card icons: keep them navy/teal, never the default grey. */
+.md-typeset .grid.cards .twemoji svg {
+  fill: var(--md-accent-fg-color);
+}
+
+/* --- Mobile -------------------------------------------------------- */
+
+@media screen and (max-width: 640px) {
+  /* Wide tables (platforms ranking, skills) stay scrollable, but
+     with a smaller font and tighter cells so more fits. */
+  .md-typeset table:not([class]) {
+    font-size: 0.8rem;
+  }
+
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td {
+    padding: 0.4em 0.6em;
+  }
+
+  .md-typeset .hero {
+    padding: 1.25rem 1rem;
+  }
+
+  .md-typeset h1 {
+    font-size: 1.6rem;
+  }
+}
