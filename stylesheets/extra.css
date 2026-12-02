@@ -1,0 +1,219 @@
+/* Frappe Research Hub theme — navy / gold / teal.
+   The same three colours as Irfaan's LinkedIn banner: deep navy,
+   warm gold, cool teal. Material's "custom" palette reads the
+   variables below; the rest is polish on top. */
+
+:root {
+  /* Primary — deep navy. */
+  --md-primary-fg-color: #0a2453;
+  --md-primary-fg-color--light: #1e4a8a;
+  --md-primary-fg-color--dark: #061733;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #dbe7f7;
+  /* Accent — teal, for links and highlights. */
+  --md-accent-fg-color: #0e7c86;
+  --md-accent-fg-color--transparent: rgba(14, 124, 134, 0.12);
+  --md-accent-bg-color: #ffffff;
+  /* Gold — decorative only: header rule, title bar, active marks. */
+  --md-gold: #d9a514;
+  --md-gold--light: #f0c94e;
+  --md-code-font: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0d2b57;
+  --md-primary-fg-color--light: #1e4a8a;
+  --md-primary-fg-color--dark: #0a2453;
+  --md-accent-fg-color: #2dd4bf;
+  --md-accent-fg-color--transparent: rgba(45, 212, 191, 0.14);
+  --md-gold: #e3b341;
+  --md-gold--light: #f0c94e;
+  /* Links: Material 9.8 colours links with --md-typeset-a-color, which
+     defaults to --md-primary-fg-color (dark navy) — NOT the accent.
+     Navy on white is fine in light mode, but navy on the near-black
+     slate background is unreadable. Bright teal in dark mode fixes
+     body links, table links, the active nav/TOC item, heading
+     permalink anchors and code-that-is-a-link in one place. */
+  --md-typeset-a-color: #2dd4bf;
+  /* Inline code: Material's slate code colour is a muted grey on a
+     dark pill — legible but noticeably dimmer than body text. Bring
+     it up to near-white so `bench` commands and the like read as
+     clearly as the surrounding text. */
+  --md-code-fg-color: #e8edf2;
+}
+
+/* Footer credit link in dark mode (it inherits the link colour). */
+[data-md-color-scheme="slate"] .md-footer a {
+  color: #2dd4bf;
+}
+
+/* Direct link colours in dark mode, on top of the variable above.
+   Belt and braces: even if a variable is resolved somewhere
+   unexpected, these explicit rules make every link teal — body links,
+   table links, active nav + TOC items, code inside links, heading
+   permalink anchors, and the prev/next footer links. */
+[data-md-color-scheme="slate"] .md-typeset a,
+[data-md-color-scheme="slate"] .md-typeset a code,
+[data-md-color-scheme="slate"] .md-nav__link--active,
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--active > .md-nav__link,
+[data-md-color-scheme="slate"] .md-footer__link {
+  color: #2dd4bf;
+}
+
+/* The h1 title bar in dark mode: the navy half of the gradient is
+   invisible on the dark background, so start it in teal instead. */
+[data-md-color-scheme="slate"] .md-typeset h1::after {
+  background: linear-gradient(90deg, #2dd4bf, var(--md-gold));
+}
+
+/* --- Header ------------------------------------------------------ */
+
+/* Navy gradient with a thin gold rule underneath — the banner look. */
+.md-header {
+  background: linear-gradient(90deg, #0a2453 0%, #123a75 70%, #14457f 100%);
+  border-bottom: 3px solid var(--md-gold);
+  box-shadow: 0 1px 8px rgba(6, 23, 51, 0.4);
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  background: linear-gradient(90deg, #081c42 0%, #0d2b57 70%, #103463 100%);
+}
+
+/* The tab bar under the header stays solid navy. */
+.md-tabs {
+  background-color: #0a2453;
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: #0d2b57;
+}
+
+/* The logo mark sits well next to the site title. */
+.md-header__button.md-logo img {
+  border-radius: 0.4rem;
+}
+
+/* --- Typography -------------------------------------------------- */
+
+/* Tighter, bolder headings; the page title in navy with a short
+   navy-to-gold bar underneath it. */
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--md-primary-fg-color);
+  margin-bottom: 0.4em;
+}
+
+.md-typeset h1::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #0a2453, var(--md-gold));
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  border-bottom: 2px solid var(--md-accent-fg-color--transparent);
+  padding-bottom: 0.3em;
+}
+
+.md-typeset h3 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: #dbe7f7;
+}
+
+/* Links: teal accent, clear hover. */
+.md-typeset a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.md-typeset a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* --- Tables ------------------------------------------------------ */
+
+/* Navy header row, soft zebra rows, rounded frame. */
+.md-typeset table:not([class]) {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(10, 36, 83, 0.12);
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: #fff;
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) tr:nth-child(even) td {
+  background-color: rgba(10, 36, 83, 0.04);
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* --- Code -------------------------------------------------------- */
+
+.md-typeset code {
+  border-radius: 0.3rem;
+}
+
+.md-typeset pre > code {
+  border-radius: 0.5rem;
+}
+
+/* --- Admonitions & blockquotes ----------------------------------- */
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(10, 36, 83, 0.1);
+}
+
+/* Logical property, so the bar stays on the reading side in any direction.
+   No opacity — dimmed text reads as dull, especially in dark mode. */
+.md-typeset blockquote {
+  border-inline-start: 3px solid var(--md-accent-fg-color);
+  color: inherit;
+}
+
+/* --- Navigation -------------------------------------------------- */
+
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* Active tab gets a gold underline instead of the default. */
+.md-tabs__link--active {
+  color: var(--md-gold--light);
+}
+
+/* --- Search ------------------------------------------------------ */
+
+.md-search__input {
+  border-radius: 0.5rem;
+}
+
+/* --- Language switcher ------------------------------------------- */
+
+/* The header language selector is the only way to switch languages
+   on inner pages — give it a gold outline so it is easy to spot. */
+.md-header__option .md-select {
+  border: 1px solid var(--md-gold);
+  border-radius: 0.5rem;
+}
+
+.md-header__option .md-select:hover {
+  border-color: var(--md-gold--light);
+}
