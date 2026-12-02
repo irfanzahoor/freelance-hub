@@ -16,11 +16,16 @@ Toptal / Lemon.io / Gun.io pehle nahi — acceptance ~1-3%, ERPNext ki khaas dem
 - `skills/` — SkillPath ki 20 services + nayi top 5: ERPNext, marketing, SaaS, AI, automation, video, data, design
 - `research/` — deep research reports, sources ke sath
 - `updates/YYYY-MM-DD.md` — daily updates: naye ERPNext jobs, fee/rule changes, leads
-- `templates/` — Upwork proposal, Fiverr gig, Forum reply, LinkedIn DM
+- `leads/` — abi ka targeting plan: best lead ki pehchan, roz ka 90-min routine, 30-din targets, 5 sawal, 10 ghaltiyan
+- `templates/` — Upwork proposal, Frappe Forum reply, LinkedIn DM — copy-paste nahi, har baar client ke hisab se bharo
 
 ## Skills — 25 total
 
 Vol 00 Service Selector ke sath Vols 01-20 (SkillPath) + Vols 21-25 (nayi top 5). Poori list `skills/README.md` me hai. Hero skills: Vol 11 ERPNext Implementation, Vol 19 SaaS Development, Vol 21 AI Integration, Vol 22 Workflow Automation, marketing Vols 01-10.
+
+## Leads — abi kaise target karein
+
+Poora plan `leads/README.md` me hai. Mukhtasar: Upwork primary (roz 2-3 tailored proposals, $22-25/hr), Frappe Forum roz subah check karo (0% fee, 30-50% advance), Fiverr 3 packaged gigs, LinkedIn Services + hafte me 1 post, GitHub pinned repos se inbound. Roz 90 minute: subah Upwork + Forum + Fiverr + LinkedIn, shaam ko leads `updates/` me likho. Pehle 30 din: 40-60 proposals, 5-8 Forum replies, 4 LinkedIn posts, 2-3 paid pilots.
 
 ## Daily flow
 
