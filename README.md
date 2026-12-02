@@ -1,6 +1,6 @@
-# Freelance Hub — 20 Services, Noob se Pro
+# Freelance Hub — 25 Skills, Noob se Pro
 
-Freelance platforms, skills aur leads — aik jagah. ERPNext hero skill hai, baaki skills SkillPath ki 20 services se aati hain.
+Freelance platforms, skills aur leads — aik jagah. ERPNext hero skill hai, baaki skills SkillPath ki 20 services + nayi top 5 se aati hain.
 
 ## Start kahan se karein
 
@@ -13,14 +13,14 @@ Toptal / Lemon.io / Gun.io pehle nahi — acceptance ~1-3%, ERPNext ki khaas dem
 ## Repo structure
 
 - `platforms/` — 20 platforms, har aik ki file: fee, Pakistan payout, kya chahiye, leads kaise generate karein
-- `skills/` — SkillPath ki 20 services: ERPNext, marketing, SaaS aur baaki
+- `skills/` — SkillPath ki 20 services + nayi top 5: ERPNext, marketing, SaaS, AI, automation, video, data, design
 - `research/` — deep research reports, sources ke sath
 - `updates/YYYY-MM-DD.md` — daily updates: naye ERPNext jobs, fee/rule changes, leads
 - `templates/` — Upwork proposal, Fiverr gig, Forum reply, LinkedIn DM
 
-## Skills — SkillPath 20
+## Skills — 25 total
 
-Vol 00 Service Selector ke sath Vols 01-20. Poori list `skills/README.md` me hai. Hero skills: Vol 11 ERPNext Implementation, Vol 19 SaaS Development, marketing Vols 01-10.
+Vol 00 Service Selector ke sath Vols 01-20 (SkillPath) + Vols 21-25 (nayi top 5). Poori list `skills/README.md` me hai. Hero skills: Vol 11 ERPNext Implementation, Vol 19 SaaS Development, Vol 21 AI Integration, Vol 22 Workflow Automation, marketing Vols 01-10.
 
 ## Daily flow
 

@@ -41,3 +41,15 @@ Source: SkillPath v1.3.0+4 (irfanzahoor/skillpath, private) — 21 books, 412 mo
 - 20 White-label Agency — 1-3 mahine (pehle ek service aani chahiye)
 
 Hero skills is hub ke liye: Vol 11 ERPNext Implementation, Vol 19 SaaS Development, aur marketing Vols 01-10.
+
+## Top 5 nayi skills — Vol 21-25 (added 2026-12-02)
+
+SkillPath 20 ke ilawa, 2026 ki demand ke hisab se top 5. Har aik ki poori file `skills/21-...` se `skills/25-...` folders me hai.
+
+- 21 AI Integration & Agent Development — AI tools ko business systems se jorna (Upwork growth 178%)
+- 22 Workflow Automation (n8n / Make / Zapier) — repeat kaam automate karna (Fiverr n8n searches 125% up)
+- 23 AI Video Editing & Generation — AI ads, UGC videos, Shorts (Upwork growth ~329%)
+- 24 Data Analytics & Business Intelligence — ERPNext data se dashboards aur decisions
+- 25 UX / UI Design — landing pages, dashboards, mobile apps (market $35-150/hr)
+
+Ab hub me kul 25 skills hain: SkillPath 20 + nayi 5.
