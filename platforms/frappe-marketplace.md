@@ -26,7 +26,7 @@ ERPNext-specific jobs aur partner subcontracting. Frappe Marketplace job board (
 - **Jobs board: Phase 1 se** — Forum jaisa hi hai, 0% fee.
 - **Partner subcontracting: Phase 3-4 se** — jab track record ho.
 
-## Warning
+!!! warning "Warning"
 
-- Partner ko approach karne se pehle apna kaam proof ke sath tayyar rakho.
-- Direct jobs pe advance + milestones lo — escrow nahi hai.
+    - Partner ko approach karne se pehle apna kaam proof ke sath tayyar rakho.
+    - Direct jobs pe advance + milestones lo — escrow nahi hai.

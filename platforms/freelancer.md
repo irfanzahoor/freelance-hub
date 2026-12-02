@@ -25,7 +25,7 @@ Volume bidding — chhote ERPNext tasks, fixes, chhoti customizations. Bara impl
 
 **Phase 2 se, selective.** Primary kabhi mat banao — Upwork + Forum pehle. Yahan sirf tab bid karo jab Upwork pe us din koi match wali job na ho.
 
-## Warning
+!!! warning "Warning"
 
-- Bids khareedne se pehle hisab karo — har bid ki cost hai, aur jeetne ka rate kam hai.
-- Contests aur bohat kam budget wali jobs skip karo.
+    - Bids khareedne se pehle hisab karo — har bid ki cost hai, aur jeetne ka rate kam hai.
+    - Contests aur bohat kam budget wali jobs skip karo.

@@ -24,7 +24,7 @@ Vetted remote developer contracts aur full-time roles. ERPNext demand Low hai �
 
 **Phase 3 se.** Upwork reviews + portfolio ke sath apply karo.
 
-## Warning
+!!! warning "Warning"
 
-- ERPNext edge yahan invisible hai — generic Python/JS dev ki tarah judge hoge.
-- Sirf is pe depend mat karo.
+    - ERPNext edge yahan invisible hai — generic Python/JS dev ki tarah judge hoge.
+    - Sirf is pe depend mat karo.

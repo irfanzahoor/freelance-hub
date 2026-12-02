@@ -24,7 +24,7 @@ Premium senior contracts — rate ceiling sab se zyada hai. ERPNext demand Low h
 
 **Phase 3 se.** Pehle Upwork pe 5-10 reviews + strong portfolio banao. Test project ki tayyari karo (live coding + real project).
 
-## Warning
+!!! warning "Warning"
 
-- Process lamba hai — hafton ka. Is doran Upwork band mat karo.
-- ERPNext niche yahan nahi bikta — premium generic dev ki tarah compete karna parega.
+    - Process lamba hai — hafton ka. Is doran Upwork band mat karo.
+    - ERPNext niche yahan nahi bikta — premium generic dev ki tarah compete karna parega.

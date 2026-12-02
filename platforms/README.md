@@ -2,6 +2,13 @@
 
 Har platform ki poori file neeche link hai: fee, Pakistan payout, kya chahiye, leads kaise, aur kab use karna hai (kis phase me — `roadmap/README.md` dekho).
 
+**Tiers — pehle ye samajh lo:**
+
+- **Top 6 — shuru yahin se:** Upwork, Fiverr, Frappe Forum, LinkedIn, Freelancer.com, GitHub. Yahan ERPNext demand real hai aur Pakistan payout bina friction ke hai.
+- **Beech wale — backup ya side income:** Guru, PeoplePerHour, Contra (0% invoicing), Codementor (mentoring), Frappe Marketplace (niche aggregator).
+- **Vetted networks — Phase 3 se:** Lemon.io, Arc, Toptal, Braintrust, Gun.io, Flexiple. Acha pay karte hain lekin generic senior engineering bechte hain, ERPNext nahi — acceptance ~1-8% (platforms ke apne claims).
+- **Low-fit — sirf is liye list me hain taake waqt zaya na ho:** Turing (ERPNext kaam nahi), Wellfound (startup roles), Malt (Europe-only, Pakistan payout nahi).
+
 | # | Platform | Fee | ERPNext demand | File |
 |---|---|---|---|---|
 | 1 | Upwork | 0-15% (~10%) + Connects | High | [upwork.md](upwork.md) |

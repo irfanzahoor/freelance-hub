@@ -23,6 +23,6 @@ Full-time remote US contracts. **ERPNext ka kaam yahan nahi hai** — 2026 ki Pa
 
 **Kabhi primary mat banao.** Sirf side income ke liye AI tasks dekh lo, agar time ho. ERPNext kaam yahan mat dhoondo.
 
-## Warning
+!!! warning "Warning"
 
-- Jo waqt Turing ki vetting me lagao ge, wohi waqt Upwork proposals me zyada return dega.
+    - Jo waqt Turing ki vetting me lagao ge, wohi waqt Upwork proposals me zyada return dega.

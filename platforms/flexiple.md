@@ -23,7 +23,7 @@ Curated mid-senior startup contracts. ERPNext demand Low hai — generic startup
 
 **Phase 3 se.** Upwork reviews + portfolio ke sath.
 
-## Warning
+!!! warning "Warning"
 
-- Bina Pakistan confirmation ke apply mat karo — waqt zaya hoga.
-- ERPNext niche yahan nahi hai.
+    - Bina Pakistan confirmation ke apply mat karo — waqt zaya hoga.
+    - ERPNext niche yahan nahi hai.

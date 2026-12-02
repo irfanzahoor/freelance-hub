@@ -34,3 +34,8 @@ Fee/payout details guides se hain jo Upwork Help Centre ko cite karte hain — l
 4. Proposals 3-5/day, quality over volume: 2-line opener unke problem ko unke alfaaz me, 1 proof link (GitHub repo / food-manufacturing app), 3-step plan + paid pilot price ($150, 3 din), aik easy closing question.
 5. Pehle 2-3 jobs pilot price pe, free kaam kabhi nahi. Review delivery ke waqt hi mango.
 6. Pilot ke baad retainer propose karo Upwork messages me contract khatam hone se pehle. Pehle contract me payment off-platform mat lo — ban ka risk hai aur payment protection khatam ho jati hai.
+
+!!! warning "Warning"
+
+    - Fee aur payout guides se hain jo Upwork Help Centre ko cite karte hain — client ko quote karne se pehle live proposal screen pe exact fee dobara check kar lena.
+    - Pehle contract me payment off-platform mat lo — ban ka risk hai aur payment protection khatam ho jati hai.

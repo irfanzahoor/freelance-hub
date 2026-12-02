@@ -2,7 +2,7 @@
 
 ## Kya kaam milta hai
 
-Startup full-time / contract roles. ERPNext demand None-Low hai — startups aam tor pe ERPNext nahi chalate, wo halke tools use karte hain.
+Startup full-time / contract roles — Wellfound pehle AngelList Talent tha. ERPNext demand None-Low hai — startups aam tor pe ERPNext nahi chalate, wo halke tools use karte hain.
 
 ## Fee aur Pakistan payout
 
@@ -19,7 +19,7 @@ Startup full-time / contract roles. ERPNext demand None-Low hai — startups aam
 
 **Phase 4 se**, agar startup me full-time/contract role chahiye ho. Freelance ERPNext ke liye primary nahi.
 
-## Warning
+!!! warning "Warning"
 
-- Startup ka payment risk hota hai — advance + milestones likhwa lo.
-- ERPNext roles yahan na ke barabar hain.
+    - Startup ka payment risk hota hai — advance + milestones likhwa lo.
+    - ERPNext roles yahan na ke barabar hain.

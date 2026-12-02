@@ -37,3 +37,8 @@ Niches jahan price zyada hai: manufacturing implementation, Tally/QuickBooks mig
 4. Pehle reviews: gig link LinkedIn / Frappe Forum / WhatsApp pe share karo — pehle orders aksar apne network se aate hain, Fiverr search se nahi. Pehle 5 orders ke liye Basic $40-50, phir raise karo. Fake reviews mat lo — ban ho jata hai.
 5. Har completed order ke baad monthly support gig offer karo (from $80/mo) aur agle phase ka custom offer do.
 6. Fiverr ko review-generating channel samjho, main income ka nahi — 20% + 14 din clearance ke sath $500 mahina ~$400 haath me aata hai ~17 din baad.
+
+!!! warning "Warning"
+
+    - $5-20 wali anchor price tumhara rate set na kare — pehle 5 orders ke baad price raise karo, warna months tak $5-20 pe atke raho ge.
+    - Fiverr se main income ki umeed mat rakho — 20% fee + 14 din clearance ke sath ye review-generating channel hai.

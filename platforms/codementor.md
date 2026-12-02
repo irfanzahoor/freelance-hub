@@ -25,7 +25,7 @@ Paid mentoring + chhote dev jobs / code reviews. ERPNext projects ki demand Low 
 
 **Phase 3-4 se.** Jab tumhare paas sikhane layak depth ho — pehle seekho, phir sikhao.
 
-## Warning
+!!! warning "Warning"
 
-- PayPal payout se bacho — bank/Wise prefer karo.
-- Ye side income + authority ka channel hai, primary income ka nahi.
+    - PayPal payout se bacho — bank/Wise prefer karo.
+    - Ye side income + authority ka channel hai, primary income ka nahi.

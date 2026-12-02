@@ -23,7 +23,7 @@ Senior US/EU contract-to-hire roles. ERPNext demand None-Low hai — generic sen
 
 **Phase 3-4 se**, aur sirf tab jab 10 saal ke qareeb experience ho ya strong senior proof ho. Naye bande ke liye nahi.
 
-## Warning
+!!! warning "Warning"
 
-- Payout rail Pakistan ke liye offer pe confirm karo — pehle se pooch lo.
-- ERPNext niche yahan nahi hai.
+    - Payout rail Pakistan ke liye offer pe confirm karo — pehle se pooch lo.
+    - ERPNext niche yahan nahi hai.

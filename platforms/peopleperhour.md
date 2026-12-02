@@ -24,7 +24,7 @@ UK/EU clients — repeat-client kaam. ERPNext demand Low-Medium hai. Achi baat: 
 
 **Phase 2 se.** UK/EU clients chahiye hon to acha hai. Primary nahi — Upwork pehle.
 
-## Warning
+!!! warning "Warning"
 
-- Shuru ki fee 20% hai — price quote karte waqt zehen me rakho.
-- Application reject ho to profile behtar kar ke dobara apply karo.
+    - Shuru ki fee 20% hai — price quote karte waqt zehen me rakho.
+    - Application reject ho to profile behtar kar ke dobara apply karo.

@@ -24,7 +24,7 @@ Long senior startup contracts — fast matching. ERPNext demand Low hai: ye gene
 
 **Phase 3 se.** Pehle apply mat karo — reject hone ka chance zyada hai, aur dobara apply karna mushkil hota hai.
 
-## Warning
+!!! warning "Warning"
 
-- ERPNext niche yahan nahi bikta — yahan generic senior dev ki tarah compete karna parega.
-- Sirf is pe depend mat karo — Upwork jaari rakho.
+    - ERPNext niche yahan nahi bikta — yahan generic senior dev ki tarah compete karna parega.
+    - Sirf is pe depend mat karo — Upwork jaari rakho.

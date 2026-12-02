@@ -24,7 +24,7 @@ Portfolio-led direct clients — yahan job board chhota hai, ERPNext demand Low 
 
 **Phase 2 se** — invoicing tool ke tor pe. Job dhoondne ke liye nahi, paise lene ke liye.
 
-## Warning
+!!! warning "Warning"
 
-- Stripe/Pakistan payout pehle verify karo — bina verify kiye client ko Contra invoice mat bhejo.
-- ERPNext jobs yahan mat dhoondo — yahan woh nahi hain.
+    - Stripe/Pakistan payout pehle verify karo — bina verify kiye client ko Contra invoice mat bhejo.
+    - ERPNext jobs yahan mat dhoondo — yahan woh nahi hain.

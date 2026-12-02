@@ -24,7 +24,7 @@ Enterprise / Fortune 1000 contracts — bade clients, lambe contracts. ERPNext d
 
 **Phase 3 se.** Enterprise kaam ka experience ho to faida hai.
 
-## Warning
+!!! warning "Warning"
 
-- Net-30 matlab payment 30 din baad — cash flow plan karo.
-- Offer pe payout rail likhwa lo — pehle se confirm karo.
+    - Net-30 matlab payment 30 din baad — cash flow plan karo.
+    - Offer pe payout rail likhwa lo — pehle se confirm karo.

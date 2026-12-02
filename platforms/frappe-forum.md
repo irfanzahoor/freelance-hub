@@ -28,7 +28,7 @@ Direct, high-intent ERPNext hires: implementation, customization, migration, sup
 
 **Phase 1 se** — Day 1 se shuru karo, Upwork ke sath parallel. Ye tumhare 0%-fee channels me se aik hai.
 
-## Warning
+!!! warning "Warning"
 
-- Advance ke baghair kaam mat karo — koi protection nahi hai.
-- Client ki identity check karo: unki company, purani posts, GitHub — pehle dekh lo.
+    - Advance ke baghair kaam mat karo — koi protection nahi hai.
+    - Client ki identity check karo: unki company, purani posts, GitHub — pehle dekh lo.

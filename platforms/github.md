@@ -26,7 +26,7 @@ Inbound leads — clients tumhe dhoondte hain, tum unhe nahi. Jo GitHub se aata 
 
 **Phase 1 se** setup karo, **Phase 2-3 se** leads aane lagte hain. Ye investment hai — aaj ka kaam 3 mahine baad lead deta hai.
 
-## Warning
+!!! warning "Warning"
 
-- Sirf GitHub pe depend mat karo — ye slow channel hai, Upwork ke sath chalao.
-- Repo khaali ya adhura mat chhoro — aik polished repo 5 adhure repos se behtar hai.
+    - Sirf GitHub pe depend mat karo — ye slow channel hai, Upwork ke sath chalao.
+    - Repo khaali ya adhura mat chhoro — aik polished repo 5 adhure repos se behtar hai.

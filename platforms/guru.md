@@ -24,6 +24,6 @@ Chhote-mid size jobs — niche specialists ke liye. ERPNext demand Low-Medium ha
 
 **Phase 2 se, backup ke tor pe.** Primary kabhi mat banao. Upwork pe koi match wali job na ho to yahan check karo.
 
-## Warning
+!!! warning "Warning"
 
-- Paid plan pehle mat lo — pehle free bids se 1-2 jobs jeeto, phir socho.
+    - Paid plan pehle mat lo — pehle free bids se 1-2 jobs jeeto, phir socho.

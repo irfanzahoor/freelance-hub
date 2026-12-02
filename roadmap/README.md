@@ -76,7 +76,7 @@ Targets andaze hain, guarantee nahi. Rates Upwork Pakistan guides aur research r
 
 **Goal:** Premium clients, vetted networks, niche authority.
 
-**Platforms:** Ab vetted networks pe apply karo — Toptal, Lemon.io, Arc, Braintrust, Gun.io, Flexiple. In ki acceptance bohat kam hai (Toptal ~3%, Lemon.io 1.2% — ye platforms ke apne claims hain, independent verify nahi hue), is liye Upwork reviews ke baghair apply mat karna tha. Ab tumhare paas reviews + portfolio hai.
+**Platforms:** Ab vetted networks pe apply karo — Toptal, Lemon.io, Arc, Braintrust, Gun.io, Flexiple. In ki acceptance bohat kam hai (Toptal ~3%, Lemon.io 1.2% — ye platforms ke apne claims hain, independent verify nahi hue), is liye Upwork reviews ke baghair apply mat karo. Ab tumhare paas reviews + portfolio hai.
 - Har network ki file `platforms/` me hai — fee, vetting steps, Pakistan payout pehle parh lo.
 - Aik waqt me 1-2 pe apply karo, sab pe aik sath nahi.
 

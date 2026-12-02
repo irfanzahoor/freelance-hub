@@ -26,7 +26,7 @@ Direct B2B ERPNext clients: business owners, COOs, finance heads. Ye gig shopper
 
 **Phase 1 se** setup karo, **Phase 2 se** direct leads aane lagte hain. Ye slow shuru hota hai lekin sab se saste aur best leads deta hai — 0% fee.
 
-## Warning
+!!! warning "Warning"
 
-- DM me lambi pitch mat bhejo — 5 lines, 1 relevant kaam, call ka offer.
-- Aik bande ko dobara DM mat karo agar reply na aaye.
+    - DM me lambi pitch mat bhejo — 5 lines, 1 relevant kaam, call ka offer.
+    - Aik bande ko dobara DM mat karo agar reply na aaye.

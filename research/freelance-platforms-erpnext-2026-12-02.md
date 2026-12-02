@@ -193,14 +193,15 @@
 
 ---
 
-## Could not verify / Open questions
-- **Upwork live:** the research browser was Cloudflare-blocked on upwork.com on 2 Dec 2026 ("Sorry, you have been blocked"); no CAPTCHA was attempted, per research rules. All Upwork fee/payout/approval facts are therefore **index-only**, though 3+ independent Pakistan guides (Sep–Nov 2026) citing Upwork Help Centre agree on 0–15% fee, $0.99 Direct to Local Bank, $0.15/Connect. Re-check the exact fee shown on a live proposal screen before quoting a client.
-- **Live ERPNext job counts on Upwork / Freelancer.com:** job counts change hourly; the counts in §1–2 are from search results crawled late Nov 2026, not a live count on 2 Dec. Freelancer.com bid counts (57–226 bids) are from those crawled listings.
-- **Vetted-network acceptance rates** (Toptal ~3%, Lemon.io 1.2%, Arc ~2.3–6%, Gun.io ~5–10%, Braintrust ~8%, Turing ~1%) are the platforms' own claims, not independently audited; treat as directional.
-- **Contra payout from Pakistan:** Stripe Connect is not available in Pakistan; the Wise/Payoneer USD-virtual-account workaround is reported by third-party guides, not confirmed on Contra's own help pages in this research — test with a small payment before relying on it.
-- **Flexiple Pakistan acceptance:** no explicit confirmation found on Flexiple's own pages (India-focused talent pool) — confirm in writing before investing in its screening.
-- **Tax:** 1% s.154A / 0.25% PSEB figures are as reported in the Pakistan fee guides; confirm with your bank / a tax adviser — rates and PSEB registration rules change.
-- **Fiverr Pro acceptance (~1–3%)** is a third-party estimate, not a Fiverr-published figure.
+!!! question "Khule sawal — verify nahi ho sake"
+
+    - **Upwork live:** the research browser was Cloudflare-blocked on upwork.com on 2 Dec 2026 ("Sorry, you have been blocked"); no CAPTCHA was attempted, per research rules. All Upwork fee/payout/approval facts are therefore **index-only**, though 3+ independent Pakistan guides (Sep–Nov 2026) citing Upwork Help Centre agree on 0–15% fee, $0.99 Direct to Local Bank, $0.15/Connect. Re-check the exact fee shown on a live proposal screen before quoting a client.
+    - **Live ERPNext job counts on Upwork / Freelancer.com:** job counts change hourly; the counts in §1–2 are from search results crawled late Nov 2026, not a live count on 2 Dec. Freelancer.com bid counts (57–226 bids) are from those crawled listings.
+    - **Vetted-network acceptance rates** (Toptal ~3%, Lemon.io 1.2%, Arc ~2.3–6%, Gun.io ~5–10%, Braintrust ~8%, Turing ~1%) are the platforms' own claims, not independently audited; treat as directional.
+    - **Contra payout from Pakistan:** Stripe Connect is not available in Pakistan; the Wise/Payoneer USD-virtual-account workaround is reported by third-party guides, not confirmed on Contra's own help pages in this research — test with a small payment before relying on it.
+    - **Flexiple Pakistan acceptance:** no explicit confirmation found on Flexiple's own pages (India-focused talent pool) — confirm in writing before investing in its screening.
+    - **Tax:** 1% s.154A / 0.25% PSEB figures are as reported in the Pakistan fee guides; confirm with your bank / a tax adviser — rates and PSEB registration rules change.
+    - **Fiverr Pro acceptance (~1–3%)** is a third-party estimate, not a Fiverr-published figure.
 
 ## Sources
 - Upwork fees/payout (index): https://qaaf.com.pk/upwork-fee-calculator/ ; https://pakera.pk/upwork-fees-pakistan-2026/ ; https://www.elevatepay.co/blog/upwork-fees-pakistan ; https://urduinbox.com/best-ways-to-make-money-from-upwork/
