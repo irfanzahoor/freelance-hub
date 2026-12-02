@@ -21,7 +21,7 @@ Toptal / Lemon.io / Gun.io pehle nahi — acceptance ~1-3%, ERPNext ki khaas dem
 - `research/` — deep research reports, sources ke sath
 - `updates/YYYY-MM-DD.md` — daily updates: naye ERPNext jobs, fee/rule changes, leads
 - `leads/` — abi ka targeting plan: best lead ki pehchan, roz ka 90-min routine, 30-din targets, 5 sawal, 10 ghaltiyan
-- `templates/` — Upwork proposal, Frappe Forum reply, LinkedIn DM — copy-paste nahi, har baar client ke hisab se bharo
+- `templates/` — Upwork proposal, Frappe Forum reply, LinkedIn DM — copy-paste nahi, har baar client ke hisab se bharo; `templates/samples/` me 4 bhare hue samples hain (2 Upwork proposals, 1 Forum reply, 1 LinkedIn DM) — dekh ke seekho, phir apna likho
 
 ## Skills — 25 total
 

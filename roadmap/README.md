@@ -2,6 +2,8 @@
 
 Ye rasta aik naye bande ke liye design hai: har phase me **kya seekhna hai, kya banana hai, kahan apply karna hai, aur kab agle phase me jana hai**. Phase skip mat karo — har phase agle ki bunyad hai.
 
+Practical week-by-week plan: `week-by-week.md` — Week 1 day-by-day, phir week-by-week, phir month-by-month, tick karte jao.
+
 Targets andaze hain, guarantee nahi. Rates Upwork Pakistan guides aur research report se hain — live platforms pe dobara check karo.
 
 ## Phase 0 — Tayyari (Week 1)
